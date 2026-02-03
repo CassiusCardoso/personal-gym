@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/Anotações/">
+    <File Path=".gitignore" />
+    <File Path="Arch.md" />
+    <File Path="Explicação.md" />
+    <File Path="MotivoUso.md" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Gym.Api/">
+    <Project Path="src/Gym.Api/Gym.Api/Gym.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Gym.Application/">
+    <Project Path="src/Gym.Application/Gym.Application/Gym.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Gym.Domain/">
+    <Project Path="src/Gym.Domain/Gym.Domain/Gym.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Gym.Infrastructure/">
+    <Project Path="src/Gym.Infrastructure/Gym.Infrastructure/Gym.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Gym.Application.Tests/Gym.Application.Tests.csproj" />
+    <Project Path="tests/Gym.Domain.Tests/Gym.Domain.Tests.csproj" />
+    <Project Path="tests/Gym.Infrastructure.Tests/Gym.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
